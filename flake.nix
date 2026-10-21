@@ -4,8 +4,10 @@
     flake-parts.url = "github:hercules-ci/flake-parts";
     flake-parts.inputs.nixpkgs-lib.follows = "nixpkgs";
     systems.url = "github:nix-systems/default";
+    rust-overlay.url = "github:oxalica/rust-overlay";
     rust-flake.url = "github:juspay/rust-flake";
     rust-flake.inputs.nixpkgs.follows = "nixpkgs";
+    rust-flake.inputs.rust-overlay.follows = "rust-overlay";
 
     git-hooks.url = "github:cachix/git-hooks.nix";
     git-hooks.flake = false;
